@@ -7,4 +7,4 @@
  * @example
  * total(2, 5); // 10
  */
-export const total = (plazas, precio) => plazas * precio;
+export const total = (plazas, precio) => plazas + precio;
